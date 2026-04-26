@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Salmon Medley",
+    "image": "assets/images/recipe_1.jpg",
+    "sharedBy": "Olivia Lane",
+    "time": "20 mins",
+    "category": "Breakfast",
+    "likes": 300,
+    "comments": 2569
+  },
+  {
+    "title": "Quinoa Salad",
+    "image": "assets/images/recipe_2.jpg",
+    "sharedBy": "Olivia Lane",
+    "time": "25 mins",
+    "category": "Dinner",
+    "likes": 320,
+    "comments": 1876
+  },
+  {
+    "title": "Chicken Stir Fry",
+    "image": "assets/images/recipe_3.jpg",
+    "sharedBy": "Olivia Lane",
+    "time": "20 mins",
+    "category": "Breakfast",
+    "likes": 300,
+    "comments": 2569
+  },
+  {
+    "title": "Veggie Omelette",
+    "image": "assets/images/recipe_4.jpg",
+    "sharedBy": "Olivia Lane",
+    "time": "35 mins",
+    "category": "Lunch",
+    "likes": 420,
+    "comments": 1987
+  },
+  {
+    "title": "Berry Smoothie",
+    "image": "assets/images/recipe_5.jpg",
+    "sharedBy": "Olivia Lane",
+    "time": "25 mins",
+    "category": "Dinner",
+    "likes": 420,
+    "comments": 1478
+  }
+]
